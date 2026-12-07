@@ -1,0 +1,38 @@
+# 1)  create requirements.txt file
+           
+#                 RAGS
+#                    crag
+#                         requirements.txt
+#                           openai 
+#                           faiss-cpu
+#                           numpy
+#                           python-dotenv
+#                           streamlit
+
+2)  create .env file
+                RAGS
+                    crag
+                        backend 
+                               .env
+
+3)  create knowledge file
+                    backend 
+                           sample.txt
+
+4)make backend as module
+    backend 
+        __inti__.py
+
+5) create RAG application
+    backend
+        main.py
+
+
+6)  create UI (Streamlit)
+            crag
+                frontend 
+                        app.py
+
+7) ececute the application
+    
+
